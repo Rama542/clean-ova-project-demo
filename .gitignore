@@ -1,0 +1,11 @@
+node_modules/
+.env
+dist/
+uploads/
+.expo/
+android/
+ios/
+*.log
+google-services.json
+GoogleService-Info.plist
+firebase-service-account*.json

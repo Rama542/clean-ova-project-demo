@@ -1,0 +1,23 @@
+name: cleanova_companion
+description: Flutter staff companion for Cleanova — talks to the same Node.js API as the React Native apps.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.11.1
+  flutter_secure_storage: ^11.2.0
+  google_sign_in: ^7.2.0
+  image_picker: ^1.2.4
+  pinput: ^7.0.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

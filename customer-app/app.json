@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Cleanova",
+    "slug": "cleanova-customer",
+    "scheme": "cleanova",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cleanova.customer"
+    },
+    "android": {
+      "package": "com.cleanova.customer",
+      "adaptiveIcon": {
+        "backgroundColor": "#0891b2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.REPLACE_WITH_IOS_CLIENT_ID_PREFIX"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0891b2"
+        }
+      ],
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}

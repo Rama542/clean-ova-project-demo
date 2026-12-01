@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Cleanova Partner",
+    "slug": "cleanova-staff",
+    "scheme": "cleanova-staff",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cleanova.staff"
+    },
+    "android": {
+      "package": "com.cleanova.staff",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.REPLACE_WITH_IOS_CLIENT_ID_PREFIX"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Cleanova Partner uses the camera to take before/after inspection photos of the customer's car."
+        }
+      ],
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}
